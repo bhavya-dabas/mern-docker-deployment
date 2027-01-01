@@ -1,4 +1,4 @@
-> **Archive.** This is the starter code of a DevOps hackathon. My finished version is [microservices-cicd-stack](https://github.com/bhavya-dabas/microservices-cicd-stack).
+> **Archive.** This is the starter code of a DevOps hackathon. The Docker files here are an unfinished first attempt and do not run. My finished version is [microservices-cicd-stack](https://github.com/bhavya-dabas/microservices-cicd-stack).
 >
 > The application is based on a MERN template by Karan Jagtiani, used under the [MIT licence](NOTICE-upstream.txt).
 
